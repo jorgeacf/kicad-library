@@ -6,8 +6,8 @@ Personal KiCad 10 component library containing symbols, footprints, design block
 
 ```text
 kicad-library/
-├── symbols/        # Symbol libraries (*.kicad_sym), e.g. ICs.kicad_sym
-├── footprints/     # Footprint libraries (*.pretty/), e.g. ICs.pretty
+├── symbols/        # Symbol libraries (*.kicad_sym), e.g. ICs.kicad_sym, Modules.kicad_sym
+├── footprints/     # Footprint libraries (*.pretty/), e.g. ICs.pretty, Modules.pretty
 ├── design-blocks/  # Design block libraries (*.kicad_blocks/), e.g. JF_Blocks.kicad_blocks
 ├── 3dmodels/       # 3D models (*.step / *.stp) organized by category
 ├── templates/      # Custom KiCad project templates
@@ -88,6 +88,7 @@ Defining a custom path variable keeps library tables and 3D model paths portable
    | Nickname | Library Path | Library Format |
    | --- | --- | --- |
    | `JF_ICs` | `${JF_KICAD_LIB}/symbols/ICs.kicad_sym` | `KiCad` |
+   | `JF_Modules` | `${JF_KICAD_LIB}/symbols/Modules.kicad_sym` | `KiCad` |
 
 4. Click **OK**.
 
@@ -100,6 +101,7 @@ Defining a custom path variable keeps library tables and 3D model paths portable
    | Nickname | Library Path | Library Format |
    | --- | --- | --- |
    | `JF_ICs` | `${JF_KICAD_LIB}/footprints/ICs.pretty` | `KiCad` |
+   | `JF_Modules` | `${JF_KICAD_LIB}/footprints/Modules.pretty` | `KiCad` |
 
 4. Click **OK**.
 
