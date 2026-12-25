@@ -5,7 +5,7 @@
 	(layer "F.Cu")
 	(descr "QFN-24_L4.0-W4.0-P0.50-TL-EP2.8 footprint")
 	(tags "QFN-24_L4.0-W4.0-P0.50-TL-EP2.8 footprint C41414478")
-	(property "Reference" "U7"
+	(property "Reference" "REF**"
 		(at 0 -4.0762 0)
 		(layer "F.SilkS")
 		(hide yes)

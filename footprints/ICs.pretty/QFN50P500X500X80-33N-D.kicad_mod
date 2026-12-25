@@ -363,7 +363,7 @@
 		(uuid "4540b89a-9e97-4b84-99a0-741e0863db5e")
 	)
 	(embedded_fonts no)
-	(model "AT32F421K8U7.stp"
+	(model "${JF_KICAD_LIB}/3dmodels/ICs/QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
